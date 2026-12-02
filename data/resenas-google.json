@@ -1,8 +1,16 @@
 {
- "actualizado": "2026-11-29T21:44:07.561Z",
+ "actualizado": "2026-12-02T05:45:12.543Z",
  "rating": 5,
- "total": 15,
+ "total": 16,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "¡Muy ricas las empanadas! Tuvimos una fiesta y pedimos a domicilio sus empanaditas de cóctel; fueron todo un éxito y a todos los invitados les encantaron. Tienen una excelente oferta para pasabocas y agradecemos muchísimo la puntualidad y seriedad con el pedido. ¡Súper recomendados La Empanada Guerrera!",
+   "cuando": "Hace una semana",
+   "fecha": "2026-11-24T03:48:35.484627161Z",
+   "autor": "María Fernanda Castilla Duarte",
+   "uri": "https://www.google.com/maps/contrib/114832421132469804682/reviews"
+  },
   {
    "rating": 5,
    "text": "Para mí las mejores empanadas que he probado 😋 súper recomendadas , la atención excelente, para cualquier evento serían las ideales .",
@@ -34,14 +42,6 @@
    "fecha": "2026-11-22T21:34:39.114558800Z",
    "autor": "Alberto colorado",
    "uri": "https://www.google.com/maps/contrib/112697282109107934680/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "La Empanada Guerrera es una muestra de que, con esfuerzo, dedicación y muchas ganas de salir adelante, los sueños se pueden hacer realidad. 💪✨ Apoyemos los emprendimientos que nacen del corazón y de las ganas de luchar cada día. Que Dios bendiga este negocio, multiplique sus ventas y permita que siga creciendo cada día más. 🙏🙌",
-   "cuando": "Hace 1 mes",
-   "fecha": "2026-10-08T21:50:45.374323436Z",
-   "autor": "yenny tamayo",
-   "uri": "https://www.google.com/maps/contrib/110835893302219910008/reviews"
   }
  ]
 }
