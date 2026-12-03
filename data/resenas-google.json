@@ -1,8 +1,16 @@
 {
- "actualizado": "2026-12-02T05:45:12.543Z",
+ "actualizado": "2026-12-03T07:07:22.844Z",
  "rating": 5,
  "total": 16,
  "reviews": [
+  {
+   "rating": 5,
+   "text": "Las empanadas estaban muy ricas, ¡todas se las comieron! 😊\n\nPuntos a favor: llegaron calientes, el tamaño me pareció adecuado y el sabor estuvo muy bueno. También destaco la puntualidad en la entrega.\n\nComo punto a mejorar: la presentación, ya que al entregarlas en una bolsa algunas llegaron un poco aplastadas. Mi recomendación sería utilizar una cajita para conservar mejor su forma y presentación.\n\nEn general, fue una muy buena experiencia. ¡Muchas gracias!",
+   "cuando": "en la última semana",
+   "fecha": "2026-11-28T22:46:23.154491288Z",
+   "autor": "Edilberto Cuervo",
+   "uri": "https://www.google.com/maps/contrib/115316087979198153857/reviews"
+  },
   {
    "rating": 5,
    "text": "¡Muy ricas las empanadas! Tuvimos una fiesta y pedimos a domicilio sus empanaditas de cóctel; fueron todo un éxito y a todos los invitados les encantaron. Tienen una excelente oferta para pasabocas y agradecemos muchísimo la puntualidad y seriedad con el pedido. ¡Súper recomendados La Empanada Guerrera!",
@@ -34,14 +42,6 @@
    "fecha": "2026-10-08T21:17:29.037140756Z",
    "autor": "Lil Navas",
    "uri": "https://www.google.com/maps/contrib/114626636901067337698/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "Ricas y crujientes mejorar las de queso muy pequeñas😉",
-   "cuando": "Hace una semana",
-   "fecha": "2026-11-22T21:34:39.114558800Z",
-   "autor": "Alberto colorado",
-   "uri": "https://www.google.com/maps/contrib/112697282109107934680/reviews"
   }
  ]
 }
