@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-05T20:25:06.863Z",
+ "actualizado": "2026-12-06T13:23:38.986Z",
  "rating": 5,
  "total": 18,
  "reviews": [
   {
    "rating": 5,
    "text": "Las empanadas estaban muy ricas, ¡todas se las comieron! 😊\n\nPuntos a favor: llegaron calientes, el tamaño me pareció adecuado y el sabor estuvo muy bueno. También destaco la puntualidad en la entrega.\n\nComo punto a mejorar: la presentación, ya que al entregarlas en una bolsa algunas llegaron un poco aplastadas. Mi recomendación sería utilizar una cajita para conservar mejor su forma y presentación.\n\nEn general, fue una muy buena experiencia. ¡Muchas gracias!",
-   "cuando": "en la última semana",
+   "cuando": "Hace una semana",
    "fecha": "2026-11-28T22:46:23.154491288Z",
    "autor": "Edilberto Cuervo",
    "uri": "https://www.google.com/maps/contrib/115316087979198153857/reviews"
@@ -18,6 +18,14 @@
    "fecha": "2026-11-24T03:48:35.484627161Z",
    "autor": "María Fernanda Castilla Duarte",
    "uri": "https://www.google.com/maps/contrib/114832421132469804682/reviews"
+  },
+  {
+   "rating": 5,
+   "text": "Todo excelente, hicimos un pedido para un evento de 80 personas, un jueves para el sábado, Llego a tiempo, siempre estuvimos en constante contacto, todo excelente\n\nexcelente atención",
+   "cuando": "en la última semana",
+   "fecha": "2026-11-29T14:40:13.356260052Z",
+   "autor": "Maicol Gómez",
+   "uri": "https://www.google.com/maps/contrib/112784585975447935305/reviews"
   },
   {
    "rating": 5,
@@ -34,14 +42,6 @@
    "fecha": "2026-10-08T20:52:45.038060655Z",
    "autor": "Diana Santos",
    "uri": "https://www.google.com/maps/contrib/103774582627814359563/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "Las empanadas de queso bofff y todo en general muy top 💯",
-   "cuando": "Hace 1 mes",
-   "fecha": "2026-10-08T21:17:29.037140756Z",
-   "autor": "Lil Navas",
-   "uri": "https://www.google.com/maps/contrib/114626636901067337698/reviews"
   }
  ]
 }
