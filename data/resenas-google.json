@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:23:38.986Z",
+ "actualizado": "2026-12-07T03:25:48.768Z",
  "rating": 5,
  "total": 18,
  "reviews": [
@@ -22,10 +22,18 @@
   {
    "rating": 5,
    "text": "Todo excelente, hicimos un pedido para un evento de 80 personas, un jueves para el sábado, Llego a tiempo, siempre estuvimos en constante contacto, todo excelente\n\nexcelente atención",
-   "cuando": "en la última semana",
+   "cuando": "Hace una semana",
    "fecha": "2026-11-29T14:40:13.356260052Z",
    "autor": "Maicol Gómez",
    "uri": "https://www.google.com/maps/contrib/112784585975447935305/reviews"
+  },
+  {
+   "rating": 5,
+   "text": "Pedimos 2000 empanadas, son muy ricas y crujientes, yo las recomiendo y el servicio es excelente.",
+   "cuando": "en la última semana",
+   "fecha": "2026-12-01T17:12:31.882622142Z",
+   "autor": "Karen Audrey Osorio",
+   "uri": "https://www.google.com/maps/contrib/105196710225504533070/reviews"
   },
   {
    "rating": 5,
@@ -34,14 +42,6 @@
    "fecha": "2026-10-08T20:55:40.436747497Z",
    "autor": "Leidi Viviana Garcia",
    "uri": "https://www.google.com/maps/contrib/110992536921021304684/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "Empanadas muy ricas, la mejor atención, super recomendadas",
-   "cuando": "Hace 1 mes",
-   "fecha": "2026-10-08T20:52:45.038060655Z",
-   "autor": "Diana Santos",
-   "uri": "https://www.google.com/maps/contrib/103774582627814359563/reviews"
   }
  ]
 }
