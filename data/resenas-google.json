@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T18:05:13.669Z",
+ "actualizado": "2026-12-12T09:29:41.077Z",
  "rating": 5,
  "total": 25,
  "reviews": [
@@ -29,19 +29,19 @@
   },
   {
    "rating": 5,
-   "text": "Productos muy bien elaborados y bien empacados faciles se preparar en casa",
-   "cuando": "en la última semana",
-   "fecha": "2026-12-09T01:12:39.134309823Z",
-   "autor": "Sergio Lopez",
-   "uri": "https://www.google.com/maps/contrib/101964731019324997112/reviews"
-  },
-  {
-   "rating": 5,
    "text": "Todo excelente, hicimos un pedido para un evento de 80 personas, un jueves para el sábado, Llego a tiempo, siempre estuvimos en constante contacto, todo excelente\n\nexcelente atención",
    "cuando": "Hace una semana",
    "fecha": "2026-11-29T14:40:13.356260052Z",
    "autor": "Maicol Gómez",
    "uri": "https://www.google.com/maps/contrib/112784585975447935305/reviews"
+  },
+  {
+   "rating": 5,
+   "text": "Pedimos 2000 empanadas, son muy ricas y crujientes, yo las recomiendo y el servicio es excelente.",
+   "cuando": "Hace una semana",
+   "fecha": "2026-12-01T17:12:31.882622142Z",
+   "autor": "Karen Audrey Osorio",
+   "uri": "https://www.google.com/maps/contrib/105196710225504533070/reviews"
   }
  ]
 }
