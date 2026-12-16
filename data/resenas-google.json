@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-15T05:00:45.543Z",
+ "actualizado": "2026-12-16T22:11:21.543Z",
  "rating": 5,
- "total": 26,
+ "total": 27,
  "reviews": [
   {
    "rating": 5,
@@ -14,7 +14,7 @@
   {
    "rating": 5,
    "text": "Excelente servicio y atención, la comida muy buena, en especial las empanadas. Excelente calidad.",
-   "cuando": "en la última semana",
+   "cuando": "Hace una semana",
    "fecha": "2026-12-09T20:29:38.207466002Z",
    "autor": "Diego Barragán",
    "uri": "https://www.google.com/maps/contrib/100150673323638803154/reviews"
@@ -30,7 +30,7 @@
   {
    "rating": 5,
    "text": "Productos muy bien elaborados y bien empacados faciles se preparar en casa",
-   "cuando": "en la última semana",
+   "cuando": "Hace una semana",
    "fecha": "2026-12-09T01:12:39.134309823Z",
    "autor": "Sergio Lopez",
    "uri": "https://www.google.com/maps/contrib/101964731019324997112/reviews"
