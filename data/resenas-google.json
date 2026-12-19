@@ -1,15 +1,23 @@
 {
- "actualizado": "2026-12-18T08:09:40.662Z",
+ "actualizado": "2026-12-19T22:59:31.069Z",
  "rating": 5,
  "total": 28,
  "reviews": [
   {
    "rating": 5,
    "text": "Las empanadas estaban muy ricas, ¡todas se las comieron! 😊\n\nPuntos a favor: llegaron calientes, el tamaño me pareció adecuado y el sabor estuvo muy bueno. También destaco la puntualidad en la entrega.\n\nComo punto a mejorar: la presentación, ya que al entregarlas en una bolsa algunas llegaron un poco aplastadas. Mi recomendación sería utilizar una cajita para conservar mejor su forma y presentación.\n\nEn general, fue una muy buena experiencia. ¡Muchas gracias!",
-   "cuando": "Hace 2 semanas",
+   "cuando": "Hace 3 semanas",
    "fecha": "2026-11-28T22:46:23.154491288Z",
    "autor": "Edilberto Cuervo",
    "uri": "https://www.google.com/maps/contrib/115316087979198153857/reviews"
+  },
+  {
+   "rating": 5,
+   "text": "Pedi un paquete de empanadas congeladas para preparar en la airfryer y me encantaron! Son perfectas como snack o una cena ligera. Después los contacté para que me trajeran a domicilio unas cocteleras fritas para atender una tarde con mis amigas y también fueron un éxito total 🥟🔥 son puntuales y muy amables, los recomiendo con los ojos cerrados 💯",
+   "cuando": "Hace una semana",
+   "fecha": "2026-12-09T20:04:23.982410666Z",
+   "autor": "María camila Galeano",
+   "uri": "https://www.google.com/maps/contrib/113248051991773846732/reviews"
   },
   {
    "rating": 5,
@@ -34,14 +42,6 @@
    "fecha": "2026-12-09T01:12:39.134309823Z",
    "autor": "Sergio Lopez",
    "uri": "https://www.google.com/maps/contrib/101964731019324997112/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "Excelente atención y servicio, muy puntuales en la entrega, muy ricas las empanadas",
-   "cuando": "Hace una semana",
-   "fecha": "2026-12-05T15:28:38.962892018Z",
-   "autor": "Luz Dary Camelo",
-   "uri": "https://www.google.com/maps/contrib/113424003114227096885/reviews"
   }
  ]
 }
