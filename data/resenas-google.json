@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:59:31.069Z",
+ "actualizado": "2026-12-20T17:16:47.845Z",
  "rating": 5,
  "total": 28,
  "reviews": [
@@ -10,6 +10,14 @@
    "fecha": "2026-11-28T22:46:23.154491288Z",
    "autor": "Edilberto Cuervo",
    "uri": "https://www.google.com/maps/contrib/115316087979198153857/reviews"
+  },
+  {
+   "rating": 5,
+   "text": "⭐⭐⭐⭐⭐\n\n¡Excelente servicio y productos deliciosos! Se destacan por su puntualidad y cumplimiento. Tienen una gran variedad de productos de muy buena calidad y a excelentes precios. Mis favoritas son las empanadas de pollo. Las de queso son espectaculares para eventos y las congeladas también son buenísimas, prácticas y deliciosas. Sin duda, una excelente opción para compartir en cualquier ocasión. Súper recomendados!!!!",
+   "cuando": "Hace una semana",
+   "fecha": "2026-12-09T20:20:40.896674590Z",
+   "autor": "maria paula riaño",
+   "uri": "https://www.google.com/maps/contrib/108481441312046524603/reviews"
   },
   {
    "rating": 5,
@@ -34,14 +42,6 @@
    "fecha": "2026-11-24T03:48:35.484627161Z",
    "autor": "María Fernanda Castilla Duarte",
    "uri": "https://www.google.com/maps/contrib/114832421132469804682/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "Productos muy bien elaborados y bien empacados faciles se preparar en casa",
-   "cuando": "Hace una semana",
-   "fecha": "2026-12-09T01:12:39.134309823Z",
-   "autor": "Sergio Lopez",
-   "uri": "https://www.google.com/maps/contrib/101964731019324997112/reviews"
   }
  ]
 }
