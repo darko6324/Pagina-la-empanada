@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T00:11:43.394Z",
+ "actualizado": "2026-12-26T12:55:53.726Z",
  "rating": 5,
  "total": 32,
  "reviews": [
@@ -21,6 +21,14 @@
   },
   {
    "rating": 5,
+   "text": "Hice un pedido con menos de 24 horas de anticipación y me lo tomaron, me prestaron atención y no colocaron problema de nada. Fueron muy puntuales en la hora de entrega, muy ricas las empanadas y todo salió de maravilla. Gracias muy recomendados 😉👌 10/10",
+   "cuando": "Hace una semana",
+   "fecha": "2026-12-18T03:02:31.058238116Z",
+   "autor": "Zully Rodriguez",
+   "uri": "https://www.google.com/maps/contrib/103945303108688456956/reviews"
+  },
+  {
+   "rating": 5,
    "text": "Pedi un paquete de empanadas congeladas para preparar en la airfryer y me encantaron! Son perfectas como snack o una cena ligera. Después los contacté para que me trajeran a domicilio unas cocteleras fritas para atender una tarde con mis amigas y también fueron un éxito total 🥟🔥 son puntuales y muy amables, los recomiendo con los ojos cerrados 💯",
    "cuando": "Hace 2 semanas",
    "fecha": "2026-12-09T20:04:23.982410666Z",
@@ -29,19 +37,11 @@
   },
   {
    "rating": 5,
-   "text": "Hice un pedido con menos de 24 horas de anticipación y me lo tomaron, me prestaron atención y no colocaron problema de nada. Fueron muy puntuales en la hora de entrega, muy ricas las empanadas y todo salió de maravilla. Gracias muy recomendados 😉👌 10/10",
-   "cuando": "en la última semana",
-   "fecha": "2026-12-18T03:02:31.058238116Z",
-   "autor": "Zully Rodriguez",
-   "uri": "https://www.google.com/maps/contrib/103945303108688456956/reviews"
-  },
-  {
-   "rating": 5,
-   "text": "Excelente servicio y atención, la comida muy buena, en especial las empanadas. Excelente calidad.",
-   "cuando": "Hace 2 semanas",
-   "fecha": "2026-12-09T20:29:38.207466002Z",
-   "autor": "Diego Barragán",
-   "uri": "https://www.google.com/maps/contrib/100150673323638803154/reviews"
+   "text": "¡Muy ricas las empanadas! Tuvimos una fiesta y pedimos a domicilio sus empanaditas de cóctel; fueron todo un éxito y a todos los invitados les encantaron. Tienen una excelente oferta para pasabocas y agradecemos muchísimo la puntualidad y seriedad con el pedido. ¡Súper recomendados La Empanada Guerrera!",
+   "cuando": "Hace 1 mes",
+   "fecha": "2026-11-24T03:48:35.484627161Z",
+   "autor": "María Fernanda Castilla Duarte",
+   "uri": "https://www.google.com/maps/contrib/114832421132469804682/reviews"
   }
  ]
 }
